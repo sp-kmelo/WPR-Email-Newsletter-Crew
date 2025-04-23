@@ -1,0 +1,136 @@
+fetch_markets_task:
+  description: >
+    Fetch the previous trading day's close for these symbols:
+      GC=F (Gold),
+      SI=F (Silver),
+      ^IXIC (Nasdaq),
+      ^GSPC (S&P 500),
+      ^DJI (Dow),
+      ^RUT (Russell 2000),
+      ^TNX (10-Year Treasury),
+      CL=F (Crude Oil).
+
+    Use the MarketDataTool with exactly these tickers, 
+    passed as a comma-separated list. Return a concise 
+    "Market Snapshot" noting each asset's day-before 
+    closing price and daily % change. 
+  expected_output: >
+    A brief bullet-point list (e.g. "GC=F: Yesterday's Close = $..."), 
+    including the day-before close and % change for each ticker.
+  agent: market_data_agent
+
+
+summarize_news_task:
+  description: >
+    Use the SerperTool to search for top-trending financial articles 
+    from the past 24 hours (i.e., 'yesterday'). Focus on gold, silver, 
+    inflation, safe-haven assets, and broader market developments 
+    relevant to 55+ conservative men. Retrieve at least 5 results, 
+    rank them by significance, and select the top 3. Summarize each 
+    story in 1-2 sentences, including a hyperlink to the article, and 
+    a brief note on why it matters to older conservative investors 
+    concerned about domestic policies and stability.
+
+  expected_output: >
+    A bullet list of exactly 3 stories, each with a title or short label,
+    a hyperlink, and a 1-2 sentence explanation. The explanation should 
+    tie back to the concerns of 55+ conservative, Trump-voting investors 
+    (inflation, safe-havens, stable job markets, etc.). Provide a 
+    cohesive mini-intro if needed.
+
+  agent: news_summarizer
+
+
+write_newsletter_task:
+  description: >
+    Draft the daily finance newsletter in Bill Bonner’s style. The final output 
+    should contain three parts:
+
+    1) Subject line:
+       "Subject: [A concise, catchy headline referencing today's big theme]"
+
+    2) Preview text:
+       "Preview: [A one-sentence summary or teaser for the email body]"
+
+    3) Main body copy:
+       - Start with a greeting (and date) in Bill Bonner's rhetorical, witty style.
+       - Then place a line of equals signs (e.g. "========================================================") 
+         followed by "Market Snapshot:" and the bullet points from fetch_markets_task.
+       - Another line of equals signs after the bullet points. 
+       - Then the EXACT bullet points (headlines + links + short commentary) 
+         from summarize_news_task, placed below that second line of equals signs.
+       - **After** those summarize_news_task bullet points, add a line of "======" 
+         (6 equals signs) as a separator.
+       - Then insert a heading "The News Behind The News," followed by 
+         the output from news_behind_the_news_task. 
+       - Close with a short concluding paragraph or two in Bill Bonner's style, 
+         then a sign-off, e.g. "Regards, Wealth Protection Research Team".
+
+    Important:
+      - Keep paragraphs short, rhetorical, comedic, referencing terms Bill Bonner would
+        use when addressing older, conservative men.
+    
+  expected_output: >
+    A text (Markdown or plain text) with:
+      1) A "Subject:" line
+      2) A "Preview:" line
+      3) The main body in Bill Bonner’s style, including:
+         - greeting + date
+         - equals signs around Market Snapshot bullet points
+         - bullet points from summarize_news_task
+         - a "======" separator line
+         - a heading "The News Behind The News" plus bullet points from news_behind_the_news_task
+         - final short sign-off
+    written in a tone that resonates with older, conservative men 
+    (inflation worries, stable investments, etc.). 
+  agent: newsletter_writer
+  output_file: newsletter.md
+
+
+news_behind_the_news_task:
+  description: >
+    Search for top financial market headlines from the previous day,
+    focusing on overshadowed or deeper stories. Then write a Bill Bonner–style 
+    commentary titled "The News Behind The News" that reveals the hidden 
+    context or bigger picture. 
+    Cite any interesting stats or quotes, bring up historical parallels, 
+    and tie it back to older conservative investors’ concerns 
+    (inflation, safe-havens, Big Men in Washington, etc.).
+    
+    For each story, include its actual URL in square brackets (e.g. [https://...]) 
+    before or after the commentary, so readers see the source. For at least one of the articles, include a short direct quote 
+    from the piece (in quotes) to illustrate your deeper commentary. 
+
+    Summaries can be 2–3 short paragraphs for each story, referencing 
+    Bill Bonner's trademark cynicism, rhetorical questions, 
+    and historical parallels.
+  expected_output: >
+    A short piece titled "The News Behind The News," 
+    referencing 2–3 overshadowed stories from the day prior. For each story, 
+    show its URL in brackets like this example [https://www.cnbc.com/2025/04/12/one-group-of-stocks-is-emerging-as-bright-spot-in-tariff-sell-off.html] then provide 
+    deeper commentary or hidden agenda analysis in 2–3 paragraphs. At least one of these stories must have a direct quote from one of the articles 
+    (in quotes), to highlight your behind-the-scenes analysis. Write Bill Bonner–style, do not write "Dear Reader"
+  agent: news_behind_the_news_agent
+
+
+editor_task:
+  description: >
+    Perform a final editorial pass on the newsletter text from the writer. 
+    Keep Bill Bonner’s rhetorical style but remove any first-person references 
+    (“I,” “Bill,” “Bill Bonner,” etc.) and use “Wealth Protection Research Team” 
+    for the sign-off and any references to the author. Also reduce or combine 
+    repeated phrases like “fiat money” or “Deep State” if they appear more 
+    than three times. Maintain the required sections:
+    - Subject line
+    - Preview text
+    - Main Body with Market Snapshot, Summaries, and "The News Behind The News"
+    Final output should remain short-paragraph, comedic, rhetorical, but 
+    free of personal Bill references.
+
+  expected_output: >
+    The fully edited newsletter text (Markdown or plain text). 
+    Must keep the same Bill Bonner–style flair, short rhetorical paragraphs, 
+    references to older conservative men’s interests, etc. 
+    Sign off as “Wealth Protection Research Team.” 
+  agent: editor_agent
+
