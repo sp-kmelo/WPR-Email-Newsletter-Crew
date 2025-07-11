@@ -26,8 +26,8 @@ class DailyFinanceNewsletter:
     @agent
     def market_data_agent(self) -> Agent:
         """
-        Agent that fetches day-before close data (gold, silver, 
-        indexes, etc.) using the MarketDataTool.
+        Agent that fetches day-before close data (gold, silver,
+        indexes, etc.) using the MarketDataTool with Alpha Vantage API.
         """
         return Agent(
             config=self.agents_config["market_data_agent"],

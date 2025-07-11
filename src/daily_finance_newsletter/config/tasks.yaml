@@ -23,8 +23,9 @@ fetch_markets_task:
 summarize_news_task:
   description: >
     Use the SerperTool to search for top-trending financial articles 
-    from the past 24 hours (i.e., 'yesterday'). Focus on gold, silver, 
-    inflation, safe-haven assets, and broader market developments 
+    from the past 24 hours ONLY (yesterday's news). CRITICAL: Only use articles 
+    published within the last day - reject any articles more than 24 hours old. 
+    Focus on gold, silver, inflation, safe-haven assets, and broader market developments 
     relevant to 55+ conservative men. Retrieve at least 5 results, 
     rank them by significance, and select the top 3. Summarize each 
     story in 1-2 sentences, including a hyperlink to the article, and 
@@ -89,7 +90,8 @@ write_newsletter_task:
 
 news_behind_the_news_task:
   description: >
-    Search for top financial market headlines from the previous day,
+    Search for top financial market headlines from the previous day ONLY,
+    CRITICAL: Only use articles published within the last 24 hours - reject any articles older than yesterday.
     focusing on overshadowed or deeper stories. Then write a Bill Bonner–style 
     commentary titled "The News Behind The News" that reveals the hidden 
     context or bigger picture. 
@@ -97,8 +99,9 @@ news_behind_the_news_task:
     and tie it back to older conservative investors’ concerns 
     (inflation, safe-havens, Big Men in Washington, etc.).
     
-    For each story, include its actual URL in square brackets (e.g. [https://...]) 
-    before or after the commentary, so readers see the source. For at least one of the articles, include a short direct quote 
+    MANDATORY REQUIREMENT: For each story, you MUST include its actual URL in square brackets 
+    (e.g. [https://...]) at the beginning of each story analysis. This is not optional. 
+    DO NOT write any commentary without first providing the source URL. For at least one of the articles, include a short direct quote 
     from the piece (in quotes) to illustrate your deeper commentary. 
 
     Summaries can be 2–3 short paragraphs for each story, referencing 
@@ -106,9 +109,10 @@ news_behind_the_news_task:
     and historical parallels.
   expected_output: >
     A short piece titled "The News Behind The News," 
-    referencing 2–3 overshadowed stories from the day prior. For each story, 
-    show its URL in brackets like this example [https://www.cnbc.com/2025/04/12/one-group-of-stocks-is-emerging-as-bright-spot-in-tariff-sell-off.html] then provide 
-    deeper commentary or hidden agenda analysis in 2–3 paragraphs. At least one of these stories must have a direct quote from one of the articles 
+    referencing 2–3 overshadowed stories from the day prior. CRITICAL: Each story analysis MUST start with 
+    the source URL in square brackets like this example [https://www.cnbc.com/2025/04/12/one-group-of-stocks-is-emerging-as-bright-spot-in-tariff-sell-off.html] 
+    BEFORE any commentary. Then provide deeper commentary or hidden agenda analysis in 2–3 paragraphs. 
+    At least one of these stories must have a direct quote from one of the articles 
     (in quotes), to highlight your behind-the-scenes analysis. Write Bill Bonner–style, do not write "Dear Reader"
   agent: news_behind_the_news_agent
 

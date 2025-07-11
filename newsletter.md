@@ -1,73 +1,67 @@
-Subject: Gold Fever: Is Your Wealth Really Safe in Uncle Sam's Hands?
+Subject: Trump's Tariff Barrage Sends Smart Money Running to Gold
 
-Preview: As gold skyrockets past $3,400, we uncover the hidden forces at play and what it means for your nest egg.
+Preview: While Wall Street futures tumble on Trump's latest trade war threats, precious metals shine as the ultimate insurance against government tomfoolery and monetary madness.
 
-Thursday, April 24, 2025
+Monday, January 13th, 2025. Bill Bonner, writing from somewhere in the civilized world...
 
 Dear Reader,
 
-Greetings from the Emerald Isle, where the leprechauns are trading their pots of gold for barrels of crude. Can you blame them? With the yellow metal hitting stratospheric heights, even the wee folk are cashing in. But before you start digging up your backyard in search of buried treasure, let's take a gander at what's really going on in this circus we call the global economy.
+Another fine morning in the land of unintended consequences! While you were enjoying your coffee, our dear President Trump decided to shake the snow globe again with a fresh round of tariff threats. And what happens when politicians start swinging trade war hammers? Smart money does what it has done for 5,000 years... it runs to real assets that can't be printed, debased, or bamboozled by government flimflam.
+
+Let us explain what's really happening behind the curtain of this latest public spectacle.
 
 ========================================================
 Market Snapshot:
-• Gold (GC=F): Yesterday's Close = $3400.80
-• Silver (SI=F): Yesterday's Close = $32.88
-• Nasdaq (^IXIC): Yesterday's Close = $15870.90
-• S&P 500 (^GSPC): Yesterday's Close = $5158.20
-• Dow (^DJI): Yesterday's Close = $38170.41
-• Russell 2000 (^RUT): Yesterday's Close = $1840.32
-• 10-Year Treasury Yield (^TNX): Yesterday's Close = 4.41%
-• Crude Oil (CL=F): Yesterday's Close = $64.31
+
+• **GC=F (Gold):** Yesterday's Close = $3,346.05
+• **SI=F (Silver):** Yesterday's Close = $37.53
+• **^IXIC (Nasdaq):** Yesterday's Close = $16,181.10 (-0.07%)
+• **^GSPC (S&P 500):** Yesterday's Close = $6,114.90 (+0.10%)
+• **^DJI (Dow):** Yesterday's Close = $44,592.00 (+0.14%)
+• **^RUT (Russell 2000):** Yesterday's Close = $227.21 (+0.47%)
+• **^TNX (10-Year Treasury):** Yesterday's Close = 3.41% (-0.50%)
+• **CL=F (Crude Oil):** Yesterday's Close = $76.96 (+0.35%)
+
+**Key Observations:** Markets showed mixed but generally positive sentiment with small caps (Russell 2000) leading gains at +0.47%. Treasury yields declined modestly while oil posted modest gains. Gold and silver closed without percentage change data available.
 ========================================================
 
-• Gold Surges to New Heights, Breaking $3400/oz
-(https://www.reuters.com/markets/commodities/gold-soars-record-high-trade-war-concerns-weaker-dollar-2025-04-21/)
-Gold prices have shattered previous records, surpassing $3400 per ounce as investors flock to this traditional safe-haven asset. This surge is driven by escalating trade tensions and a weakening dollar, signaling growing economic uncertainty. For conservative investors, this trend underscores the importance of maintaining gold allocations as a hedge against inflation and geopolitical instability.
+• **Gold Holds Two-Day Rise With Tariffs and Interest Rates in Focus** [https://www.bloomberg.com/news/articles/2025-07-11/gold-holds-two-day-rise-with-tariffs-and-interest-rates-in-focus] - Gold extended its gains as traders focused on Trump's tariff threats and monetary policy outlook. When politicians start playing trade war games, gold does what it has done for 5,000 years... it protects wealth from government tomfoolery.
 
-• Inflation Eases to 2.4% in March, But Tariff Concerns Loom
-(https://www.cnn.com/2025/04/10/economy/us-consumer-price-index-inflation-march/index.html)
-The latest Consumer Price Index (CPI) report shows inflation cooling to 2.4% in March, down from 2.8% in February. While this decline may offer some relief, the potential impact of new tariffs on consumer goods remains a concern. Conservative investors should stay vigilant, as inflationary pressures could resurface, affecting purchasing power and retirement savings.
+• **Trump's Tariff Barrage Knocks Wall St Futures Lower** [https://www.reuters.com/business/finance/trumps-tariff-barrage-knocks-wall-st-futures-lower-2025-07-11/] - Trump announced a 35% tariff on Canadian imports starting next month and floated blanket tariffs of 15-20% on all trading partners. For conservative investors who understand that tariffs are just another tax on consumers, this signals more inflation ahead and makes precious metals look even more attractive as a hedge.
 
-• Silver Lags Behind Gold, but Analysts Remain Optimistic
-(https://www.kitco.com/news/article/2025-04-22/goldsilver-ratio-hits-105-analysts-are-not-giving-little-sibling)
-Despite gold's impressive rally, silver has struggled to keep pace, with the gold-to-silver ratio reaching 105. However, analysts maintain a positive outlook for silver, citing its industrial applications and potential for catch-up growth. For conservative investors seeking diversification within precious metals, silver may present an opportunity for long-term value, especially if economic activity rebounds.
+• **JPMorgan CEO Dimon Says Markets Under-Pricing Risk of Higher US Interest Rates** [https://www.reuters.com/business/finance/jpmorgan-ceo-dimon-says-markets-under-pricing-risk-higher-us-interest-rates-2025-07-10/] - Jamie Dimon warned that markets aren't pricing in the risk of higher rates, while Fed Chair Powell expects "meaningful" inflation from the administration's planned tariffs. When even the banking establishment admits the Deep State's monetary chickens are coming home to roost, it's time to own real money... not their paper promises.
 
 ======
 
 The News Behind The News
 
-Gold Glitters, But Who's Really Getting Rich?
-[https://www.reuters.com/markets/commodities/gold-soars-record-high-trade-war-concerns-weaker-dollar-2025-04-21/]
+Good morning from the land of unintended consequences and monetary madness. While the financial press obsesses over the latest market highs and Fed tea leaves, three stories from the past 24 hours tell us everything we need to know about what's really happening to our funny money system.
 
-Well, well, well. Look who's shining bright these days. Gold has smashed through the $3,400 barrier, leaving even the most bullish goldbugs slack-jawed. But before you rush to your local pawn shop to cash in Grandma's wedding ring, let's ponder what's really driving this golden frenzy.
+**The Tariff Hammer Falls Again**
 
-"Gold prices soared briefly above $3,490 per ounce on Tuesday, hitting a new record high," trumpets the mainstream media. But what they won't tell you is that this isn't just about investors seeking a safe haven. No, no. This is about the slow, steady debasement of our beloved greenback by the money-printing wizards at the Federal Reserve. As the dollar weakens, gold strengthens. It's a tale as old as time – or at least as old as fiat currency.
+Our dear President Trump decided to ratchet up the trade war again, threatening a 35% tariff on Canadian imports starting August 1st. Gold jumped as investors did what sensible people have done for millennia when governments start playing beggar-thy-neighbor games.
 
-And let's not forget our dear friend in the White House. His recent tirades against the Fed chief have only added fuel to the fire. It seems the more our leaders squabble, the more the yellow metal gleams. Funny how that works, isn't it?
+What's the real story here? Trump's tariff threats aren't just about trade negotiations. They're about to unleash another wave of inflation on American consumers. When you slap a 35% tax on Canadian lumber, oil, and agricultural products, who do you think pays? Not the Canadians, that's for sure. It's the American families trying to buy groceries and build houses who'll get stuck with the bill.
 
-Inflation: The Silent Thief Gets a bit Quieter
-[https://www.usinflationcalculator.com/inflation/current-inflation-rates/]
+And what do smart investors do when they see inflation coming down the pike? They buy gold. Because unlike the promises of politicians or the paper IOUs printed by central banks, gold has maintained its purchasing power for 5,000 years.
 
-Now, here's a headline that might have you breathing a sigh of relief: "The annual inflation rate for the United States was 2.4% for the 12 months ending March, compared to the previous rate increase of 2.8%." Hallelujah! Inflation is cooling off! Time to pop the champagne and celebrate, right?
+**The Fed's Inflation Denial**
 
-Not so fast, dear reader. While the number crunchers in Washington might be patting themselves on the back, let's remember that even at 2.4%, inflation is still nibbling away at your purchasing power. It's like a termite in your wooden leg – you might not feel it right away, but give it time, and you'll certainly notice when you try to stand up.
+Meanwhile, the Federal Reserve's officials are telling us it's "too soon to know" the inflation impact of tariffs. Really? It's too soon to know that when you tax imports, prices go up? This is the same crowd that missed the inflation surge in 2021, calling it "transitory" while families watched their grocery bills double.
 
-And here's the kicker – this "lower" inflation rate doesn't account for the sneaky way prices really increase. When was the last time you got a bigger candy bar for the same price? Or noticed how your favorite cereal box suddenly got a bit slimmer? Shrinkflation, they call it. I call it pulling the wool over our eyes.
+Fed officials are now saying they expect to cut rates twice this year. But here's the rub: if Trump's tariffs start stoking inflation again, how can they possibly cut rates? They'll be caught between the rock of rising prices and the hard place of an economy addicted to easy money.
 
-Silver: The Forgotten Stepchild of Precious Metals?
-[https://www.kitco.com/news/article/2025-04-22/goldsilver-ratio-hits-105-analysts-are-not-giving-little-sibling]
+The writing is on the wall for anyone with eyes to see. Central bankers have backed themselves into a corner where they can't raise rates without crashing the debt-addled economy, and they can't lower rates without fueling more inflation.
 
-While gold basks in the limelight, poor old silver seems to be languishing in the shadows. The gold-to-silver ratio has hit a whopping 105, meaning it takes 105 ounces of silver to buy just one ounce of gold. Some might see this as a sign that silver is undervalued and due for a comeback. But let's not forget – silver is the fickle cousin in the precious metals family.
+**The Empire's Economic Woes**
 
-"Analysts maintain a positive outlook for silver, citing its industrial applications and potential for catch-up growth," the experts tell us. But haven't we heard this tune before? Silver has always been the bridesmaid, never the bride. Its dual nature as both a precious and industrial metal means it's often caught between two worlds, never fully committing to either.
+Across the pond, the UK economy just posted its second straight month of contraction, catching the experts completely by surprise. The once-mighty British Empire is now shrinking faster than a wool sweater in hot water.
 
-So, there you have it, folks. Gold is soaring, inflation is "cooling," and silver is... well, being silver. As always, the real story isn't in the headlines – it's in the fine print, the historical patterns, and the machinations of the Big Men in their marble buildings. Keep your wits about you, and remember – in a world of funny money and fickle markets, the only true wealth is the one you can hold in your hands and the wisdom you keep in your head.
+The UK's problems are a preview of what's coming to America. Massive government debt, currency debasement, and an economy increasingly dependent on financial engineering rather than real production. When the productivity of the private sector can't keep up with the appetite of the public sector, you get exactly what Britain is experiencing: economic contraction disguised as "stimulus."
 
-In times like these, dear reader, it pays to be skeptical. The financial world is a stage, and we're all just players in this grand economic theater. While the elites in Washington and Wall Street perform their elaborate dance, it's up to us to see through the smoke and mirrors.
+Mark our words, Dear Reader. The days of easy money and endless asset bubbles are numbered. When the music stops, you want to be holding real assets, not paper promises. Gold, silver, productive real estate, and profitable businesses will be the only things standing when the tide of funny money finally recedes.
 
-Remember, the same folks who told us subprime mortgages were a sure bet are now assuring us that inflation is under control. Pardon us if we don't take their word as gospel. After all, in the game of musical chairs that is modern finance, it's always the little guy who's left standing when the music stops.
-
-So, what's a prudent investor to do? Keep your powder dry, your gold close, and your skepticism closer. The day of reckoning always comes, and when it does, you'll want to be holding something more substantial than IOUs from Uncle Sam.
+The message is clear as a bell: governments are about to make holding their currencies a losing proposition. The only question is whether you'll be prepared when the reckoning comes.
 
 Regards,
-The Wealth Protection Research Team
+Wealth Protection Research Team
